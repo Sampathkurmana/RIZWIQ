@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.xshield.childagent.RoutesParityTest" tests="23" skipped="0" failures="0" errors="0" timestamp="2026-06-20T13:44:42.250Z" hostname="ANONYMUS" time="0.084">
+  <properties/>
+  <testcase name="screenshots_is_media" classname="com.example.xshield.childagent.RoutesParityTest" time="0.07"/>
+  <testcase name="commands_forceSync_is_default" classname="com.example.xshield.childagent.RoutesParityTest" time="0.006"/>
+  <testcase name="files_is_media" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="commands_instant_is_default" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="webrtc_signaling_is_webrtc" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="commands_gestures_is_webrtc" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="captured_photos_is_media" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="commands_stream_is_webrtc" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="info_paths_are_default" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="live_call_logs_is_sync" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="alerts_is_sync" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="live_sms_logs_is_sync" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="status_fileExplorer_is_media" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="fcm_tokens_is_default" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="keylogs_is_sync" classname="com.example.xshield.childagent.RoutesParityTest" time="0.001"/>
+  <testcase name="commands_fileExplorer_is_media" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="live_stream_is_webrtc" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="status_is_default" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="pairing_is_default" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="devices_is_default" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="blocking_is_sync" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="firestore_subcollections_match" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <testcase name="live_locations_is_default" classname="com.example.xshield.childagent.RoutesParityTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

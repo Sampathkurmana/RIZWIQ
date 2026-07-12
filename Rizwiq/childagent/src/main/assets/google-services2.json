@@ -1,0 +1,70 @@
+ 
+    
+{
+  "project_info": {
+    "project_number": "981048424764",
+    "project_id": "thinkindex-official",
+    "storage_bucket": "thinkindex-official.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981048424764:android:69f86bcf2cab88aff1c639",
+        "android_client_info": {
+          "package_name": "com.example.xshield"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "981048424764-ehr5s01trpqtmp13kaj9c4k1kpk57v6b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE8OE0mednOz0LtMKm8V5gQ_rjXXSPfQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "981048424764-ehr5s01trpqtmp13kaj9c4k1kpk57v6b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981048424764:android:b17e1556aca5a75ef1c639",
+        "android_client_info": {
+          "package_name": "com.example.xshield.childagent"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "981048424764-ehr5s01trpqtmp13kaj9c4k1kpk57v6b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE8OE0mednOz0LtMKm8V5gQ_rjXXSPfQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "981048424764-ehr5s01trpqtmp13kaj9c4k1kpk57v6b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

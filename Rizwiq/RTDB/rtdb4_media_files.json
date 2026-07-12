@@ -1,0 +1,69 @@
+{
+  "screenshots": {
+    "DEVICE_UUID_12345": {
+      "screenshot_1718600000000": {
+        "name": "Screenshot_20260617_110000.jpg",
+        "hostingerFileId": 142,
+        "mimeType": "image/jpeg",
+        "capturedAt": 1718600000000
+      }
+    }
+  },
+  "captured_photos": {
+    "DEVICE_UUID_12345": {
+      "photo_1718600001000": {
+        "name": "Photo_20260617_110005.jpg",
+        "hostingerFileId": 143,
+        "mimeType": "image/jpeg",
+        "capturedAt": 1718600001000
+      }
+    }
+  },
+  "files": {
+    "DEVICE_UUID_12345": {
+      "root": {
+        "path": "/storage/emulated/0",
+        "isDir": true,
+        "children": [
+          {
+            "name": "Download",
+            "path": "/storage/emulated/0/Download",
+            "isDir": true
+          },
+          {
+            "name": "test_document.pdf",
+            "path": "/storage/emulated/0/test_document.pdf",
+            "isDir": false,
+            "size": 1048576
+          }
+        ]
+      }
+    }
+  },
+  "commands": {
+    "DEVICE_UUID_12345": {
+      "fileExplorer": {
+        "command": "list_dir",
+        "path": "/storage/emulated/0/Download",
+        "targetFile": "",
+        "timestamp": 1718600000000
+      }
+    }
+  },
+  "status": {
+    "DEVICE_UUID_12345": {
+      "fileExplorer": {
+        "currentDir": [
+          {
+            "name": "receipt.pdf",
+            "path": "/storage/emulated/0/Download/receipt.pdf",
+            "isDir": false,
+            "size": 512000
+          }
+        ],
+        "previewData": "data:image/webp;base64,UklGR...",
+        "downloadUrl": "https://skillsupriselab.com/kss/download.php?file_id=144&version=original"
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "pairing": {
+    "123456": {
+      "deviceId": "samsung_SM_G991B_13_4a682b9c70a1e",
+      "linkedAt": 1781001000000
+    },
+    "654321": {
+      "deviceId": "xiaomi_22111317I_14_867353065193414",
+      "linkedAt": 1781011200000
+    }
+  },
+  "devices": {
+    "samsung_SM_G991B_13_4a682b9c70a1e": {
+      "deviceId": "samsung_SM_G991B_13_4a682b9c70a1e",
+      "deviceName": "samsung SM-G991B",
+      "androidVersion": "Android 13",
+      "lastSync": 1781001010000
+    },
+    "xiaomi_22111317I_14_867353065193414": {
+      "deviceId": "xiaomi_22111317I_14_867353065193414",
+      "deviceName": "redmi",
+      "androidVersion": "Android 14",
+      "lastSync": 1781011223702
+    }
+  },
+  "status": {
+    "samsung_SM_G991B_13_4a682b9c70a1e": {
+      "deviceId": "samsung_SM_G991B_13_4a682b9c70a1e",
+      "pairingCode": "123456",
+      "deviceName": "samsung SM-G991B",
+      "androidVersion": "Android 13",
+      "firstLinked": 1781001000000,
+      "lastSync": 1781001010000,
+      "batteryLevel": 84,
+      "isCharging": true,
+      "networkType": "Home_Wifi",
+      "state": "online",
+      "lastSeen": 1781001020000,
+      "gpsEnabled": true,
+      "networkLocationEnabled": true
+    },
+    "xiaomi_22111317I_14_867353065193414": {
+      "deviceId": "xiaomi_22111317I_14_867353065193414",
+      "pairingCode": "654321",
+      "deviceName": "redmi",
+      "androidVersion": "Android 14",
+      "firstLinked": 1781011200000,
+      "lastSync": 1781011223702,
+      "batteryLevel": 100,
+      "isCharging": true,
+      "networkType": "Wi-Fi (JioTrue5G)",
+      "state": "online",
+      "lastSeen": 1781011223702,
+      "chargingRate": "+350 mA",
+      "model": "22111317I",
+      "manufacturer": "Xiaomi",
+      "sdkVersion": "34",
+      "brand": "Redmi",
+      "hardware": "qcom",
+      "board": "mannar",
+      "gpsEnabled": true,
+      "networkLocationEnabled": true,
+      "detailedSpecs": {
+        "ramTotal": "6.0 GB",
+        "ramAvailable": "3.2 GB",
+        "cpu": "Qualcomm Snapdragon Octa-core Max 2.01GHz",
+        "osVersion": "2.0.6.0.UMQINXM",
+        "securityUpdate": "2025-08-01",
+        "modelNum": "22111317I",
+        "baseband": "4.c2-00029-MANNAR_GEN_PACK-1.51598.3.55539.27",
+        "kernel": "5.4.289-qgki-g3dd36cfe40b3",
+        "storageTotal": "128 GB",
+        "storageAvailable": "13.4 GB",
+        "batteryStatus": "Fully charged",
+        "sim1Number": "+91 98765 43210",
+        "sim2Number": "Tap to show info",
+        "sim1Operator": "Jio True5G",
+        "sim2Operator": "Not available",
+        "sim1Imei": "867353065193414",
+        "sim2Imei": "867353065193422"
+      }
+    }
+  },
+  "files": {
+    "samsung_SM_G991B_13_4a682b9c70a1e": {
+      "totalFiles": 2,
+      "scannedAt": 1781001010000,
+      "rootPath": "/storage/emulated/0",
+      "items": [
+        {
+          "name": "photo.jpg",
+          "path": "/storage/emulated/0/DCIM/Camera/photo.jpg",
+          "relPath": "DCIM/Camera/photo.jpg",
+          "dir": "/storage/emulated/0/DCIM/Camera",
+          "size": 204850,
+          "ext": "jpg",
+          "mime": "image/jpeg",
+          "type": "Image",
+          "date": 1781001000000
+        },
+        {
+          "name": "homework.pdf",
+          "path": "/storage/emulated/0/Download/homework.pdf",
+          "relPath": "Download/homework.pdf",
+          "dir": "/storage/emulated/0/Download",
+          "size": 1542000,
+          "ext": "pdf",
+          "mime": "application/pdf",
+          "type": "PDF",
+          "date": 1781001001000
+        }
+      ]
+    },
+    "xiaomi_22111317I_14_867353065193414": {
+      "totalFiles": 1,
+      "scannedAt": 1781011223702,
+      "rootPath": "/storage/emulated/0",
+      "items": [
+        {
+          "name": "photo.jpg",
+          "path": "/storage/emulated/0/DCIM/Camera/photo.jpg",
+          "relPath": "DCIM/Camera/photo.jpg",
+          "dir": "/storage/emulated/0/DCIM/Camera",
+          "size": 204850,
+          "ext": "jpg",
+          "mime": "image/jpeg",
+          "type": "Image",
+          "date": 1781011200000
+        }
+      ]
+    }
+  }
+}

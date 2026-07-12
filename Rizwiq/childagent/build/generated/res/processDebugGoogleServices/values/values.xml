@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firebase_database_url" translatable="false">https://xsheild-3973c-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">256260164480</string>
+    <string name="google_api_key" translatable="false">AIzaSyAPtwowoo8WM5NIyunyXAqhEh2kWgZh3ko</string>
+    <string name="google_app_id" translatable="false">1:256260164480:android:5d8e1d9732ffa854624f65</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAPtwowoo8WM5NIyunyXAqhEh2kWgZh3ko</string>
+    <string name="google_storage_bucket" translatable="false">xsheild-3973c.firebasestorage.app</string>
+    <string name="project_id" translatable="false">xsheild-3973c</string>
+</resources>

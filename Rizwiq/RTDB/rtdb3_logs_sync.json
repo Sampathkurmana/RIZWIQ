@@ -1,0 +1,34 @@
+{
+  "live_sms_logs": {
+    "DEVICE_UUID_12345": {
+      "sms_log_1718600000000": {
+        "address": "+15551234567",
+        "body": "Hello, this is a test SMS message.",
+        "type": "incoming",
+        "date": 1718600000000
+      }
+    }
+  },
+  "live_call_logs": {
+    "DEVICE_UUID_12345": {
+      "call_log_1718600002000": {
+        "number": "+15559876543",
+        "type": "incoming",
+        "duration": 120,
+        "date": 1718600002000
+      }
+    }
+  },
+  "blocking": {
+    "DEVICE_UUID_12345": {
+      "calls": [
+        "+15559999999",
+        "+15550000000"
+      ],
+      "calls_global": {
+        "blockUnknown": true,
+        "blockAll": false
+      }
+    }
+  }
+}

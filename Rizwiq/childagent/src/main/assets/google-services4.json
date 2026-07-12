@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "300973585009",
+    "project_id": "xshield4-a6b04",
+    "storage_bucket": "xshield4-a6b04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300973585009:android:9f9a6fc289d3fc665721d0",
+        "android_client_info": {
+          "package_name": "com.example.xshield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiyUd7m1QGLS-c8cos7Cm6R2IXo8IbZN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300973585009:android:ead7d246a82d1d225721d0",
+        "android_client_info": {
+          "package_name": "com.example.xshield.childagent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiyUd7m1QGLS-c8cos7Cm6R2IXo8IbZN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

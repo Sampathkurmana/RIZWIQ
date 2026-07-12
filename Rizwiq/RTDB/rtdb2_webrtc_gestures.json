@@ -1,0 +1,50 @@
+{
+  "webrtc_signaling": {
+    "DEVICE_UUID_12345": {
+      "offers": {
+        "offer_session_id_xyz": {
+          "sdp": "v=0\no=- 12345 2 IN IP4 127.0.0.1...",
+          "type": "offer",
+          "timestamp": 1718600000000
+        }
+      },
+      "answers": {
+        "answer_session_id_abc": {
+          "sdp": "v=0\no=- 54321 2 IN IP4 127.0.0.1...",
+          "type": "answer",
+          "timestamp": 1718600000000
+        }
+      },
+      "ice_candidates": {
+        "candidate_id_1": {
+          "candidate": "candidate:842130438 1 udp 1677721601 192.168.1.100 50000 typ host...",
+          "sdpMLineIndex": 0,
+          "sdpMid": "0"
+        }
+      }
+    }
+  },
+  "commands": {
+    "DEVICE_UUID_12345": {
+      "stream": {
+        "active": true,
+        "type": "screen_share",
+        "requestedAt": 1718600000000
+      },
+      "gestures": {
+        "tap": {
+          "x": 0.45,
+          "y": 0.62,
+          "timestamp": 1718600000000
+        },
+        "drag": {
+          "startX": 0.1,
+          "startY": 0.5,
+          "endX": 0.9,
+          "endY": 0.5,
+          "timestamp": 1718600000000
+        }
+      }
+    }
+  }
+}

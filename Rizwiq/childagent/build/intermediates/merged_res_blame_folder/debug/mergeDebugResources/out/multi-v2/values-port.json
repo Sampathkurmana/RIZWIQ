@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.xshield.childagent-mergeDebugResources-49:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Sampath Kurmana\\.gradle\\caches\\9.4.1\\transforms\\1897ce5906cfb3dc31e99f4228bb80b6\\transformed\\appcompat-1.7.0\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

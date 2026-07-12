@@ -1,0 +1,61 @@
+{
+  "devices": {
+    "DEVICE_UUID_12345": {
+      "pairSecret": "plaintext_pairing_secret_generated_by_child",
+      "deviceInfo": {
+        "deviceName": "Samsung Galaxy S24",
+        "osVersion": "14",
+        "battery": "85% (Charging)",
+        "network": "Home_Wifi",
+        "lastActive": 1718600000000
+      }
+    }
+  },
+  "status": {
+    "DEVICE_UUID_12345": {
+      "presence": "online",
+      "lastSeen": 1718600000000,
+      "activeCall": {
+        "status": "idle",
+        "number": "",
+        "name": ""
+      }
+    }
+  },
+  "live_locations": {
+    "DEVICE_UUID_12345": {
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "speed": 0.0,
+      "accuracy": 12.5,
+      "timestamp": 1718600000000
+    }
+  },
+  "commands": {
+    "DEVICE_UUID_12345": {
+      "instant": {
+        "screenshot": {
+          "trigger": true,
+          "timestamp": 1718600000000
+        },
+        "location": {
+          "trigger": true,
+          "timestamp": 1718600000000
+        }
+      }
+    }
+  },
+  "command_results": {
+    "DEVICE_UUID_12345": {
+      "lastCommand": "screenshot",
+      "status": "success",
+      "timestamp": 1718600000000
+    }
+  },
+  "pairing": {
+    "pairing_code_9988": {
+      "device_uuid": "DEVICE_UUID_12345",
+      "timestamp": 1718600000000
+    }
+  }
+}

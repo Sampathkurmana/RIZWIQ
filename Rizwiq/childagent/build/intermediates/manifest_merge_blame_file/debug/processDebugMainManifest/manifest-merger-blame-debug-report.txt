@@ -1,0 +1,1085 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.xshield.childagent"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="35" />
+9-->INJECTED
+10
+11    <!--
+12         ==========================================
+13         ALL MONITORING PERMISSIONS
+14         (Granted via single button in SetupActivity)
+15         ==========================================
+16    -->
+17
+18
+19    <!-- Call log access -->
+20    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+20-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:11:5-72
+20-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:11:22-69
+21    <uses-permission android:name="android.permission.WRITE_CALL_LOG" />
+21-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:12:5-73
+21-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:12:22-70
+22    <uses-permission android:name="android.permission.PROCESS_OUTGOING_CALLS" />
+22-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:13:5-81
+22-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:13:22-78
+23    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+23-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:14:5-77
+23-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:14:22-74
+24
+25    <!-- SMS access -->
+26    <uses-permission android:name="android.permission.READ_SMS" />
+26-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:18:5-67
+26-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:18:22-64
+27    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+27-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:19:5-70
+27-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:19:22-67
+28
+29    <!-- Contacts -->
+30    <uses-permission android:name="android.permission.READ_CONTACTS" />
+30-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:22:5-72
+30-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:22:22-69
+31
+32    <!-- Location -->
+33    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+33-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:25:5-79
+33-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:25:22-76
+34    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+34-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:26:5-81
+34-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:26:22-78
+35    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+35-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:27:5-85
+35-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:27:22-82
+36
+37    <!-- Camera & Media -->
+38    <uses-permission android:name="android.permission.CAMERA" />
+38-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:30:5-65
+38-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:30:22-62
+39    <uses-permission
+39-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:31:5-32:38
+40        android:name="android.permission.READ_EXTERNAL_STORAGE"
+40-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:31:22-77
+41        android:maxSdkVersion="32" />
+41-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:32:9-35
+42    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+42-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:33:5-76
+42-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:33:22-73
+43    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+43-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:34:5-75
+43-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:34:22-72
+44    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+44-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:35:5-75
+44-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:35:22-72
+45    <!-- Manage All Files Access (Android 11+) -->
+46    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+46-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:37:5-38:47
+46-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:37:22-79
+47    <!-- Documents (PDFs, docx, etc.) — Android 13+ -->
+48    <uses-permission
+48-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:40:5-41:38
+49        android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
+49-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:40:22-87
+50        android:maxSdkVersion="33" />
+50-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:41:9-35
+51
+52    <!-- Audio -->
+53    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+53-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:44:5-71
+53-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:44:22-68
+54
+55    <!-- Notifications (Android 13+) -->
+56    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+56-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:47:5-77
+56-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:47:22-74
+57
+58    <!-- Telephony state (SIM & IMEI details) -->
+59    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+59-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:50:5-75
+59-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:50:22-72
+60
+61    <!-- Auto-start on reboot -->
+62    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+62-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:53:5-81
+62-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:53:22-78
+63
+64    <!-- Network -->
+65    <uses-permission android:name="android.permission.INTERNET" />
+65-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:56:5-67
+65-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:56:22-64
+66    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+66-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:57:5-79
+66-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:57:22-76
+67    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+67-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:58:5-76
+67-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:58:22-73
+68
+69    <!-- Background service -->
+70    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+70-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:61:5-77
+70-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:61:22-74
+71    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+71-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:62:5-87
+71-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:62:22-84
+72    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+72-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:63:5-86
+72-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:63:22-83
+73    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+73-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:64:5-84
+73-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:64:22-81
+74    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+74-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:65:5-94
+74-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:65:22-91
+75    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+75-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:66:5-88
+75-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:66:22-85
+76
+77    <!-- Wake lock to keep service alive -->
+78    <uses-permission android:name="android.permission.WAKE_LOCK" />
+78-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:69:5-68
+78-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:69:22-65
+79
+80    <!-- Ask to be exempt from battery optimisation so the service survives Doze / OEM kills -->
+81    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+81-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:72:5-95
+81-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:72:22-92
+82
+83    <!--
+84         Full-screen-intent notification to surface the screen-capture consent on OEMs that block
+85         background activity launches (OPPO/Xiaomi/Vivo)
+86    -->
+87    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+87-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:76:5-81
+87-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:76:22-78
+88
+89    <!-- Overlay permission for lockscreen -->
+90    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+90-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:79:5-78
+90-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:79:22-75
+91    <!-- Required by older versions of Google Play services to create IID tokens -->
+92    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+92-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:26:5-82
+92-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:26:22-79
+93    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+93-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:26:5-110
+93-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:26:22-107
+94    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+94-->[com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d030a46c36d4edabccce8260e4bafc8c\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:27:5-79
+94-->[com.google.android.gms:play-services-measurement-impl:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d030a46c36d4edabccce8260e4bafc8c\transformed\play-services-measurement-impl-22.1.2\AndroidManifest.xml:27:22-76
+95
+96    <permission
+96-->[androidx.core:core:1.13.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\094690fd432040674fc1a3c0575e1e2e\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+97        android:name="com.example.xshield.childagent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+97-->[androidx.core:core:1.13.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\094690fd432040674fc1a3c0575e1e2e\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+98        android:protectionLevel="signature" />
+98-->[androidx.core:core:1.13.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\094690fd432040674fc1a3c0575e1e2e\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+99
+100    <uses-permission android:name="com.example.xshield.childagent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+100-->[androidx.core:core:1.13.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\094690fd432040674fc1a3c0575e1e2e\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+100-->[androidx.core:core:1.13.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\094690fd432040674fc1a3c0575e1e2e\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+101    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+101-->[com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\9f18296d0ce87a3dafcd3257e1418e58\transformed\recaptcha-18.5.1\AndroidManifest.xml:9:5-98
+101-->[com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\9f18296d0ce87a3dafcd3257e1418e58\transformed\recaptcha-18.5.1\AndroidManifest.xml:9:22-95
+102    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+102-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:26:5-88
+102-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:26:22-85
+103    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+103-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:27:5-82
+103-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:27:22-79
+104
+105    <application
+105-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:81:5-215:19
+106        android:name="com.example.xshield.childagent.XShieldApplication"
+106-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:82:9-43
+107        android:allowBackup="false"
+107-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:83:9-36
+108        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+108-->[androidx.core:core:1.13.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\094690fd432040674fc1a3c0575e1e2e\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+109        android:debuggable="true"
+110        android:extractNativeLibs="true"
+110-->INJECTED
+111        android:hardwareAccelerated="true"
+111-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:87:9-43
+112        android:icon="@drawable/ic_health_logo"
+112-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:86:9-48
+113        android:label="@string/app_name"
+113-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:84:9-41
+114        android:requestLegacyExternalStorage="true"
+114-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:88:9-52
+115        android:testOnly="true"
+116        android:theme="@style/Theme.ChildAgent" >
+116-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:85:9-48
+117
+118        <!-- Main setup activity — shown to parent when first configuring -->
+119        <activity
+119-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:91:9-100:20
+120            android:name="com.example.xshield.childagent.SetupActivity"
+120-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:92:13-72
+121            android:exported="true"
+121-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:93:13-36
+122            android:screenOrientation="portrait"
+122-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:94:13-49
+123            android:windowSoftInputMode="stateHidden" >
+123-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:95:13-54
+124            <intent-filter>
+124-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:96:13-99:29
+125                <action android:name="android.intent.action.MAIN" />
+125-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:97:17-69
+125-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:97:25-66
+126
+127                <category android:name="android.intent.category.LAUNCHER" />
+127-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:98:17-77
+127-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:98:27-74
+128            </intent-filter>
+129        </activity>
+130
+131        <!-- Foreground monitoring service — runs silently in background -->
+132        <service
+132-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:103:9-108:46
+133            android:name="com.example.xshield.childagent.MonitoringService"
+133-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:104:13-76
+134            android:directBootAware="true"
+134-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:108:13-43
+135            android:exported="false"
+135-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:106:13-37
+136            android:foregroundServiceType="dataSync|location|camera|mediaProjection|microphone"
+136-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:105:13-96
+137            android:stopWithTask="false" />
+137-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:107:13-41
+138
+139        <!-- Screen share permission helper activity -->
+140        <activity
+140-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:111:9-115:49
+141            android:name="com.example.xshield.childagent.ScreenShareHelperActivity"
+141-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:112:13-84
+142            android:excludeFromRecents="true"
+142-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:115:13-46
+143            android:exported="false"
+143-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:114:13-37
+144            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+144-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:113:13-72
+145
+146        <!-- Custom Lock Screen Overlay Activity -->
+147        <activity
+147-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:118:9-124:40
+148            android:name="com.example.xshield.childagent.LockOverlayActivity"
+148-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:119:13-78
+149            android:excludeFromRecents="true"
+149-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:123:13-46
+150            android:exported="false"
+150-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:124:13-37
+151            android:launchMode="singleTask"
+151-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:121:13-44
+152            android:stateNotNeeded="true"
+152-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:122:13-42
+153            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" />
+153-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:120:13-77
+154
+155        <!-- Silent Screenshot via Accessibility (no dialog, no notification shown to child) -->
+156        <service
+156-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:127:9-138:19
+157            android:name="com.example.xshield.childagent.XShieldAccessibilityService"
+157-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:128:13-86
+158            android:exported="true"
+158-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:130:13-36
+159            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+159-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:129:13-79
+160            android:stopWithTask="false" >
+160-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:131:13-41
+161            <intent-filter>
+161-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:132:13-134:29
+162                <action android:name="android.accessibilityservice.AccessibilityService" />
+162-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:133:17-92
+162-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:133:25-89
+163            </intent-filter>
+164
+165            <meta-data
+165-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:135:13-137:72
+166                android:name="android.accessibilityservice"
+166-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:136:17-60
+167                android:resource="@xml/accessibility_service_config" />
+167-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:137:17-69
+168        </service>
+169
+170        <!-- Call screening service to block numbers automatically -->
+171        <service
+171-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:142:9-150:19
+172            android:name="com.example.xshield.childagent.CallBlockerService"
+172-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:143:13-77
+173            android:exported="true"
+173-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:145:13-36
+174            android:permission="android.permission.BIND_SCREENING_SERVICE" >
+174-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:144:13-75
+175            <intent-filter>
+175-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:147:13-149:29
+176                <action android:name="android.telecom.CallScreeningService" />
+176-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:148:17-79
+176-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:148:25-76
+177            </intent-filter>
+178        </service>
+179
+180        <!-- Boot receiver — restarts service after device reboot -->
+181        <receiver
+181-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:153:9-167:20
+182            android:name="com.example.xshield.childagent.BootReceiver"
+182-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:154:13-71
+183            android:directBootAware="true"
+183-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:157:13-43
+184            android:enabled="true"
+184-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:156:13-35
+185            android:exported="false" >
+185-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:155:13-37
+186            <intent-filter android:priority="999" >
+186-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:158:13-166:29
+186-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:158:28-50
+187                <action android:name="android.intent.action.BOOT_COMPLETED" />
+187-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:159:17-79
+187-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:159:25-76
+188                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+188-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:160:17-86
+188-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:160:25-83
+189                <action android:name="android.intent.action.USER_PRESENT" />
+189-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:161:17-77
+189-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:161:25-74
+190                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+190-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:162:17-79
+190-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:162:25-76
+191                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+191-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:163:17-82
+191-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:163:25-79
+192                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+192-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:164:17-82
+192-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:164:25-79
+193                <action android:name="com.example.xshield.childagent.RESTART_SERVICE" />
+193-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:165:17-89
+193-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:165:25-86
+194            </intent-filter>
+195        </receiver>
+196
+197        <!-- Real-time SMS interception receiver -->
+198        <receiver
+198-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:170:9-176:20
+199            android:name="com.example.xshield.childagent.SmsReceiver"
+199-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:171:13-70
+200            android:exported="true" >
+200-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:172:13-36
+201            <intent-filter android:priority="999" >
+201-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:173:13-175:29
+201-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:173:28-50
+202                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+202-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:174:17-82
+202-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:174:25-79
+203            </intent-filter>
+204        </receiver>
+205
+206        <!-- Notification Listener Service — captures messaging app notifications -->
+207        <!-- User must manually enable via Settings → Special app access → Notification access -->
+208        <service
+208-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:180:9-189:19
+209            android:name="com.example.xshield.childagent.XShieldNotificationListener"
+209-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:181:13-86
+210            android:exported="true"
+210-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:184:13-36
+211            android:label="@string/app_name"
+211-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:182:13-45
+212            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+212-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:183:13-87
+213            android:stopWithTask="false" >
+213-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:185:13-41
+214            <intent-filter>
+214-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:186:13-188:29
+215                <action android:name="android.service.notification.NotificationListenerService" />
+215-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:187:17-99
+215-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:187:25-96
+216            </intent-filter>
+217        </service>
+218
+219        <!-- Device Admin Receiver for lock screen -->
+220        <receiver
+220-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:192:9-204:20
+221            android:name="com.example.xshield.childagent.AdminReceiver"
+221-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:193:13-72
+222            android:description="@string/app_name"
+222-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:195:13-51
+223            android:exported="true"
+223-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:197:13-36
+224            android:label="Family Shield Admin"
+224-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:194:13-48
+225            android:permission="android.permission.BIND_DEVICE_ADMIN" >
+225-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:196:13-70
+226            <meta-data
+226-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:198:13-200:62
+227                android:name="android.app.device_admin"
+227-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:199:17-56
+228                android:resource="@xml/device_admin_rules" />
+228-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:200:17-59
+229
+230            <intent-filter>
+230-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:201:13-203:29
+231                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+231-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:202:17-82
+231-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:202:25-79
+232            </intent-filter>
+233        </receiver>
+234
+235        <!-- FCM receiver — registers token + handles parent->child command pushes -->
+236        <service
+236-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:207:9-213:19
+237            android:name="com.example.xshield.childagent.XShieldMessagingService"
+237-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:208:13-82
+238            android:exported="false" >
+238-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:209:13-37
+239            <intent-filter>
+239-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:210:13-212:29
+240                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+240-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:211:17-78
+240-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:211:25-75
+241            </intent-filter>
+242        </service>
+243
+244        <provider
+244-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:29:9-37:20
+245            android:name="androidx.startup.InitializationProvider"
+245-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:30:13-67
+246            android:authorities="com.example.xshield.childagent.androidx-startup"
+246-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:31:13-68
+247            android:exported="false" >
+247-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:32:13-37
+248            <meta-data
+248-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:34:13-36:52
+249                android:name="androidx.work.WorkManagerInitializer"
+249-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:35:17-68
+250                android:value="androidx.startup" />
+250-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:36:17-49
+251            <meta-data
+251-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\16afecd253fb4a3d86a95825c6067e86\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+252                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+252-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\16afecd253fb4a3d86a95825c6067e86\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+253                android:value="androidx.startup" />
+253-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\16afecd253fb4a3d86a95825c6067e86\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+254            <meta-data
+254-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\3e8d8243c7f229235b1d30e1139b72be\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+255                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+255-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\3e8d8243c7f229235b1d30e1139b72be\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+256                android:value="androidx.startup" />
+256-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\3e8d8243c7f229235b1d30e1139b72be\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+257            <meta-data
+257-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+258                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+258-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+259                android:value="androidx.startup" />
+259-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+260        </provider>
+261
+262        <service
+262-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:39:9-45:35
+263            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+263-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:40:13-88
+264            android:directBootAware="false"
+264-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:41:13-44
+265            android:enabled="@bool/enable_system_alarm_service_default"
+265-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:42:13-72
+266            android:exported="false" />
+266-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:43:13-37
+267        <service
+267-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:46:9-52:35
+268            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+268-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:47:13-84
+269            android:directBootAware="false"
+269-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:48:13-44
+270            android:enabled="@bool/enable_system_job_service_default"
+270-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:49:13-70
+271            android:exported="true"
+271-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:50:13-36
+272            android:permission="android.permission.BIND_JOB_SERVICE" />
+272-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:51:13-69
+273        <service
+273-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:53:9-59:35
+274            android:name="androidx.work.impl.foreground.SystemForegroundService"
+274-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:54:13-81
+275            android:directBootAware="false"
+275-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:55:13-44
+276            android:enabled="@bool/enable_system_foreground_service_default"
+276-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:56:13-77
+277            android:exported="false" />
+277-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:57:13-37
+278
+279        <receiver
+279-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:61:9-66:35
+280            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+280-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:62:13-88
+281            android:directBootAware="false"
+281-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:63:13-44
+282            android:enabled="true"
+282-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:64:13-35
+283            android:exported="false" />
+283-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:65:13-37
+284        <receiver
+284-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:67:9-77:20
+285            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+285-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:68:13-106
+286            android:directBootAware="false"
+286-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:69:13-44
+287            android:enabled="false"
+287-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:70:13-36
+288            android:exported="false" >
+288-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:71:13-37
+289            <intent-filter>
+289-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:73:13-76:29
+290                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+290-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:17-87
+290-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:25-84
+291                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+291-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:17-90
+291-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:25-87
+292            </intent-filter>
+293        </receiver>
+294        <receiver
+294-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:78:9-88:20
+295            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+295-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:79:13-104
+296            android:directBootAware="false"
+296-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:80:13-44
+297            android:enabled="false"
+297-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:81:13-36
+298            android:exported="false" >
+298-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:82:13-37
+299            <intent-filter>
+299-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:84:13-87:29
+300                <action android:name="android.intent.action.BATTERY_OKAY" />
+300-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:17-77
+300-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:25-74
+301                <action android:name="android.intent.action.BATTERY_LOW" />
+301-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:17-76
+301-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:25-73
+302            </intent-filter>
+303        </receiver>
+304        <receiver
+304-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:89:9-99:20
+305            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+305-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:90:13-104
+306            android:directBootAware="false"
+306-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:91:13-44
+307            android:enabled="false"
+307-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:92:13-36
+308            android:exported="false" >
+308-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:93:13-37
+309            <intent-filter>
+309-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:95:13-98:29
+310                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+310-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:17-83
+310-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:25-80
+311                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+311-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:17-82
+311-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:25-79
+312            </intent-filter>
+313        </receiver>
+314        <receiver
+314-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:100:9-109:20
+315            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+315-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:101:13-103
+316            android:directBootAware="false"
+316-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:102:13-44
+317            android:enabled="false"
+317-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:103:13-36
+318            android:exported="false" >
+318-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:104:13-37
+319            <intent-filter>
+319-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:106:13-108:29
+320                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+320-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:162:17-79
+320-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:162:25-76
+321            </intent-filter>
+322        </receiver>
+323        <receiver
+323-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:110:9-121:20
+324            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+324-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:111:13-88
+325            android:directBootAware="false"
+325-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:112:13-44
+326            android:enabled="false"
+326-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:113:13-36
+327            android:exported="false" >
+327-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:114:13-37
+328            <intent-filter>
+328-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:116:13-120:29
+329                <action android:name="android.intent.action.BOOT_COMPLETED" />
+329-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:159:17-79
+329-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:159:25-76
+330                <action android:name="android.intent.action.TIME_SET" />
+330-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:17-73
+330-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:25-70
+331                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+331-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:17-81
+331-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:25-78
+332            </intent-filter>
+333        </receiver>
+334        <receiver
+334-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:122:9-131:20
+335            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+335-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:123:13-99
+336            android:directBootAware="false"
+336-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:124:13-44
+337            android:enabled="@bool/enable_system_alarm_service_default"
+337-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:125:13-72
+338            android:exported="false" >
+338-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:126:13-37
+339            <intent-filter>
+339-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:128:13-130:29
+340                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+340-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:17-98
+340-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:25-95
+341            </intent-filter>
+342        </receiver>
+343        <receiver
+343-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:132:9-142:20
+344            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+344-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:133:13-78
+345            android:directBootAware="false"
+345-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:134:13-44
+346            android:enabled="true"
+346-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:135:13-35
+347            android:exported="true"
+347-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:136:13-36
+348            android:permission="android.permission.DUMP" >
+348-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:137:13-57
+349            <intent-filter>
+349-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:139:13-141:29
+350                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+350-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:17-88
+350-->[androidx.work:work-runtime:2.9.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\51aacb037685f81332e1071b78685a12\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:25-85
+351            </intent-filter>
+352        </receiver>
+353        <receiver
+353-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:29:9-40:20
+354            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+354-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:30:13-78
+355            android:exported="true"
+355-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:31:13-36
+356            android:permission="com.google.android.c2dm.permission.SEND" >
+356-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:32:13-73
+357            <intent-filter>
+357-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:33:13-35:29
+358                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+358-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:34:17-81
+358-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:34:25-78
+359            </intent-filter>
+360
+361            <meta-data
+361-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:37:13-39:40
+362                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+362-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:38:17-92
+363                android:value="true" />
+363-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:39:17-37
+364        </receiver>
+365        <!--
+366             FirebaseMessagingService performs security checks at runtime,
+367             but set to not exported to explicitly avoid allowing another app to call it.
+368        -->
+369        <service
+369-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:46:9-53:19
+370            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+370-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:47:13-82
+371            android:directBootAware="true"
+371-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:48:13-43
+372            android:exported="false" >
+372-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:49:13-37
+373            <intent-filter android:priority="-500" >
+373-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:210:13-212:29
+374                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+374-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:211:17-78
+374-->C:\Users\Sampath Kurmana\AndroidStudioProjects\xshield 2.0\Rizwiq\childagent\src\main\AndroidManifest.xml:211:25-75
+375            </intent-filter>
+376        </service>
+377        <service
+377-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:54:9-63:19
+378            android:name="com.google.firebase.components.ComponentDiscoveryService"
+378-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:55:13-84
+379            android:directBootAware="true"
+379-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+380            android:exported="false" >
+380-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:56:13-37
+381            <meta-data
+381-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:57:13-59:85
+382                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+382-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:58:17-122
+383                android:value="com.google.firebase.components.ComponentRegistrar" />
+383-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:59:17-82
+384            <meta-data
+384-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:60:13-62:85
+385                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+385-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:61:17-119
+386                android:value="com.google.firebase.components.ComponentRegistrar" />
+386-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\20c6147ed4a65fce864b7c2c2a9ea96e\transformed\firebase-messaging-24.1.0\AndroidManifest.xml:62:17-82
+387            <meta-data
+387-->[com.google.firebase:firebase-database:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\f8bd6f858746bf9a605bca1a7e115177\transformed\firebase-database-21.0.0\AndroidManifest.xml:29:13-31:85
+388                android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar"
+388-->[com.google.firebase:firebase-database:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\f8bd6f858746bf9a605bca1a7e115177\transformed\firebase-database-21.0.0\AndroidManifest.xml:30:17-120
+389                android:value="com.google.firebase.components.ComponentRegistrar" />
+389-->[com.google.firebase:firebase-database:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\f8bd6f858746bf9a605bca1a7e115177\transformed\firebase-database-21.0.0\AndroidManifest.xml:31:17-82
+390            <meta-data
+390-->[com.google.firebase:firebase-database:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\f8bd6f858746bf9a605bca1a7e115177\transformed\firebase-database-21.0.0\AndroidManifest.xml:32:13-34:85
+391                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+391-->[com.google.firebase:firebase-database:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\f8bd6f858746bf9a605bca1a7e115177\transformed\firebase-database-21.0.0\AndroidManifest.xml:33:17-109
+392                android:value="com.google.firebase.components.ComponentRegistrar" />
+392-->[com.google.firebase:firebase-database:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\f8bd6f858746bf9a605bca1a7e115177\transformed\firebase-database-21.0.0\AndroidManifest.xml:34:17-82
+393            <meta-data
+393-->[com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\443f860e28f970e0cd86e74d7b75cba7\transformed\firebase-firestore-ktx-25.1.1\AndroidManifest.xml:12:13-14:85
+394                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar"
+394-->[com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\443f860e28f970e0cd86e74d7b75cba7\transformed\firebase-firestore-ktx-25.1.1\AndroidManifest.xml:13:17-129
+395                android:value="com.google.firebase.components.ComponentRegistrar" />
+395-->[com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\443f860e28f970e0cd86e74d7b75cba7\transformed\firebase-firestore-ktx-25.1.1\AndroidManifest.xml:14:17-82
+396            <meta-data
+396-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d5253e9e7b83bd0ab893fa514fe20c4d\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:17:13-19:85
+397                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+397-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d5253e9e7b83bd0ab893fa514fe20c4d\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:18:17-122
+398                android:value="com.google.firebase.components.ComponentRegistrar" />
+398-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d5253e9e7b83bd0ab893fa514fe20c4d\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:19:17-82
+399            <meta-data
+399-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d5253e9e7b83bd0ab893fa514fe20c4d\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:20:13-22:85
+400                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+400-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d5253e9e7b83bd0ab893fa514fe20c4d\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:21:17-111
+401                android:value="com.google.firebase.components.ComponentRegistrar" />
+401-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d5253e9e7b83bd0ab893fa514fe20c4d\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:22:17-82
+402            <meta-data
+402-->[com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\a37f67219dae0d410c074510265f802b\transformed\firebase-auth-ktx-23.1.0\AndroidManifest.xml:11:13-13:85
+403                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+403-->[com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\a37f67219dae0d410c074510265f802b\transformed\firebase-auth-ktx-23.1.0\AndroidManifest.xml:12:17-119
+404                android:value="com.google.firebase.components.ComponentRegistrar" />
+404-->[com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\a37f67219dae0d410c074510265f802b\transformed\firebase-auth-ktx-23.1.0\AndroidManifest.xml:13:17-82
+405            <meta-data
+405-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:69:13-71:85
+406                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+406-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:70:17-109
+407                android:value="com.google.firebase.components.ComponentRegistrar" />
+407-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:71:17-82
+408            <meta-data
+408-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:37:13-39:85
+409                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+409-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:38:17-139
+410                android:value="com.google.firebase.components.ComponentRegistrar" />
+410-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:39:17-82
+411            <meta-data
+411-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\77609a03d6993e69f17a433a75087546\transformed\firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
+412                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+412-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\77609a03d6993e69f17a433a75087546\transformed\firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
+413                android:value="com.google.firebase.components.ComponentRegistrar" />
+413-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\77609a03d6993e69f17a433a75087546\transformed\firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
+414            <meta-data
+414-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\77609a03d6993e69f17a433a75087546\transformed\firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
+415                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+415-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\77609a03d6993e69f17a433a75087546\transformed\firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
+416                android:value="com.google.firebase.components.ComponentRegistrar" />
+416-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\77609a03d6993e69f17a433a75087546\transformed\firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
+417            <meta-data
+417-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\78c6b3138a3c48917a3addbd4129c4ce\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+418                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+418-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\78c6b3138a3c48917a3addbd4129c4ce\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+419                android:value="com.google.firebase.components.ComponentRegistrar" />
+419-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\78c6b3138a3c48917a3addbd4129c4ce\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+420            <meta-data
+420-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+421                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+421-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+422                android:value="com.google.firebase.components.ComponentRegistrar" />
+422-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+423            <meta-data
+423-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cd183a0bcae0806a16ecb253ca4f0c5c\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
+424                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+424-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cd183a0bcae0806a16ecb253ca4f0c5c\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
+425                android:value="com.google.firebase.components.ComponentRegistrar" />
+425-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cd183a0bcae0806a16ecb253ca4f0c5c\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
+426        </service>
+427
+428        <activity
+428-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:29:9-46:20
+429            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+429-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:30:13-80
+430            android:excludeFromRecents="true"
+430-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:31:13-46
+431            android:exported="true"
+431-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:32:13-36
+432            android:launchMode="singleTask"
+432-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:33:13-44
+433            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+433-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:34:13-72
+434            <intent-filter>
+434-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:35:13-45:29
+435                <action android:name="android.intent.action.VIEW" />
+435-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:36:17-69
+435-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:36:25-66
+436
+437                <category android:name="android.intent.category.DEFAULT" />
+437-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:38:17-76
+437-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:38:27-73
+438                <category android:name="android.intent.category.BROWSABLE" />
+438-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:39:17-78
+438-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:39:27-75
+439
+440                <data
+440-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:41:17-44:51
+441                    android:host="firebase.auth"
+441-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:42:21-49
+442                    android:path="/"
+442-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:43:21-37
+443                    android:scheme="genericidp" />
+443-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:44:21-48
+444            </intent-filter>
+445        </activity>
+446        <activity
+446-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:47:9-64:20
+447            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+447-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:48:13-79
+448            android:excludeFromRecents="true"
+448-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:49:13-46
+449            android:exported="true"
+449-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:50:13-36
+450            android:launchMode="singleTask"
+450-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:51:13-44
+451            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+451-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:52:13-72
+452            <intent-filter>
+452-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:53:13-63:29
+453                <action android:name="android.intent.action.VIEW" />
+453-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:36:17-69
+453-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:36:25-66
+454
+455                <category android:name="android.intent.category.DEFAULT" />
+455-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:38:17-76
+455-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:38:27-73
+456                <category android:name="android.intent.category.BROWSABLE" />
+456-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:39:17-78
+456-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:39:27-75
+457
+458                <data
+458-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:41:17-44:51
+459                    android:host="firebase.auth"
+459-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:42:21-49
+460                    android:path="/"
+460-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:43:21-37
+461                    android:scheme="recaptcha" />
+461-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\b14fc5d91c793ad47a6973047199b3d0\transformed\firebase-auth-23.1.0\AndroidManifest.xml:44:21-48
+462            </intent-filter>
+463        </activity>
+464
+465        <receiver
+465-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:29:9-33:20
+466            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+466-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:30:13-85
+467            android:enabled="true"
+467-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:31:13-35
+468            android:exported="false" >
+468-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:32:13-37
+469        </receiver>
+470
+471        <service
+471-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:35:9-38:40
+472            android:name="com.google.android.gms.measurement.AppMeasurementService"
+472-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:36:13-84
+473            android:enabled="true"
+473-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:37:13-35
+474            android:exported="false" />
+474-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:38:13-37
+475        <service
+475-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:39:9-43:72
+476            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+476-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:40:13-87
+477            android:enabled="true"
+477-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:41:13-35
+478            android:exported="false"
+478-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:42:13-37
+479            android:permission="android.permission.BIND_JOB_SERVICE" />
+479-->[com.google.android.gms:play-services-measurement:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\cbbbb1800b2aa371720fc8ac4dcd825f\transformed\play-services-measurement-22.1.2\AndroidManifest.xml:43:13-69
+480        <service
+480-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+481            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+481-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+482            android:enabled="true"
+482-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+483            android:exported="false" >
+483-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+484            <meta-data
+484-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+485                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+485-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+486                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+486-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+487        </service>
+488
+489        <activity
+489-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+490            android:name="androidx.credentials.playservices.HiddenActivity"
+490-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+491            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+491-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+492            android:enabled="true"
+492-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+493            android:exported="false"
+493-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+494            android:fitsSystemWindows="true"
+494-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+495            android:theme="@style/Theme.Hidden" >
+495-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\5b1b3c876214c8818fc8fb18b9e4729b\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+496        </activity>
+497        <activity
+497-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+498            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+498-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+499            android:excludeFromRecents="true"
+499-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+500            android:exported="false"
+500-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+501            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+501-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+502        <!--
+503            Service handling Google Sign-In user revocation. For apps that do not integrate with
+504            Google Sign-In, this service will never be started.
+505        -->
+506        <service
+506-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+507            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+507-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+508            android:exported="true"
+508-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+509            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+509-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+510            android:visibleToInstantApps="true" />
+510-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\11b15fa7a5d9936ce58c22ebde0f2ad5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+511
+512        <activity
+512-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2b95aa0074c32489ba79048df13c78c5\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+513            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+513-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2b95aa0074c32489ba79048df13c78c5\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+514            android:exported="false"
+514-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2b95aa0074c32489ba79048df13c78c5\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+515            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+515-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2b95aa0074c32489ba79048df13c78c5\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+516
+517        <service
+517-->[androidx.room:room-runtime:2.6.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\6442565d590d6ad534cf0edb04c287e9\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+518            android:name="androidx.room.MultiInstanceInvalidationService"
+518-->[androidx.room:room-runtime:2.6.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\6442565d590d6ad534cf0edb04c287e9\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+519            android:directBootAware="true"
+519-->[androidx.room:room-runtime:2.6.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\6442565d590d6ad534cf0edb04c287e9\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+520            android:exported="false" />
+520-->[androidx.room:room-runtime:2.6.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\6442565d590d6ad534cf0edb04c287e9\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+521
+522        <uses-library
+522-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\10f2b338998d544d54f4961e3e0ad036\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:23:9-25:40
+523            android:name="android.ext.adservices"
+523-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\10f2b338998d544d54f4961e3e0ad036\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:24:13-50
+524            android:required="false" />
+524-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\10f2b338998d544d54f4961e3e0ad036\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:25:13-37
+525
+526        <property
+526-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:30:9-32:61
+527            android:name="android.adservices.AD_SERVICES_CONFIG"
+527-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:31:13-65
+528            android:resource="@xml/ga_ad_services_config" />
+528-->[com.google.android.gms:play-services-measurement-api:22.1.2] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\d73ccf698d8bfb7bfe51e59eb272b6ae\transformed\play-services-measurement-api-22.1.2\AndroidManifest.xml:32:13-58
+529
+530        <provider
+530-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+531            android:name="com.google.firebase.provider.FirebaseInitProvider"
+531-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+532            android:authorities="com.example.xshield.childagent.firebaseinitprovider"
+532-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+533            android:directBootAware="true"
+533-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+534            android:exported="false"
+534-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+535            android:initOrder="100" />
+535-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\7ca869fee54fa59a8cea72869346a99e\transformed\firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+536
+537        <meta-data
+537-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\6966aa751da0259ebc9db89090b10f8a\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+538            android:name="com.google.android.gms.version"
+538-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\6966aa751da0259ebc9db89090b10f8a\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+539            android:value="@integer/google_play_services_version" />
+539-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\6966aa751da0259ebc9db89090b10f8a\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+540
+541        <receiver
+541-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+542            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+542-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+543            android:directBootAware="false"
+543-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+544            android:enabled="true"
+544-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+545            android:exported="true"
+545-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+546            android:permission="android.permission.DUMP" >
+546-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+547            <intent-filter>
+547-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+548                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+548-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+548-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+549            </intent-filter>
+550            <intent-filter>
+550-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+551                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+551-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+551-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+552            </intent-filter>
+553            <intent-filter>
+553-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+554                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+554-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+554-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+555            </intent-filter>
+556            <intent-filter>
+556-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+557                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+557-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+557-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\2f4bdc1a1536c6f858c09f5f62e68958\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+558            </intent-filter>
+559        </receiver>
+560
+561        <service
+561-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\e52782b84072c122cd1013101625c561\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
+562            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+562-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\e52782b84072c122cd1013101625c561\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
+563            android:exported="false" >
+563-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\e52782b84072c122cd1013101625c561\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
+564            <meta-data
+564-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\e52782b84072c122cd1013101625c561\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
+565                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+565-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\e52782b84072c122cd1013101625c561\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
+566                android:value="cct" />
+566-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\e52782b84072c122cd1013101625c561\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
+567        </service>
+568        <service
+568-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\33f380e63b2ba32b4b41e8b8b8a598f3\transformed\transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
+569            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+569-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\33f380e63b2ba32b4b41e8b8b8a598f3\transformed\transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
+570            android:exported="false"
+570-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\33f380e63b2ba32b4b41e8b8b8a598f3\transformed\transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
+571            android:permission="android.permission.BIND_JOB_SERVICE" >
+571-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\33f380e63b2ba32b4b41e8b8b8a598f3\transformed\transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
+572        </service>
+573
+574        <receiver
+574-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\33f380e63b2ba32b4b41e8b8b8a598f3\transformed\transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
+575            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+575-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\33f380e63b2ba32b4b41e8b8b8a598f3\transformed\transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
+576            android:exported="false" /> <!-- The activities will be merged into the manifest of the hosting app. -->
+576-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\33f380e63b2ba32b4b41e8b8b8a598f3\transformed\transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
+577        <activity
+577-->[com.google.android.play:core-common:2.0.3] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\945c8b6487369b864002ba42fa606886\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+578            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+578-->[com.google.android.play:core-common:2.0.3] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\945c8b6487369b864002ba42fa606886\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93
+579            android:exported="false"
+579-->[com.google.android.play:core-common:2.0.3] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\945c8b6487369b864002ba42fa606886\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+580            android:stateNotNeeded="true"
+580-->[com.google.android.play:core-common:2.0.3] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\945c8b6487369b864002ba42fa606886\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+581            android:theme="@style/Theme.PlayCore.Transparent" />
+581-->[com.google.android.play:core-common:2.0.3] C:\Users\Sampath Kurmana\.gradle\caches\9.4.1\transforms\945c8b6487369b864002ba42fa606886\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+582    </application>
+583
+584</manifest>

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.xshield.childagent-mergeDebugResources-50:/layout/item_video_card.xml",
+        "source": "com.example.xshield.childagent-main-53:/layout/item_video_card.xml"
+    },
+    {
+        "merged": "com.example.xshield.childagent-mergeDebugResources-50:/layout/activity_setup.xml",
+        "source": "com.example.xshield.childagent-main-53:/layout/activity_setup.xml"
+    }
+]
