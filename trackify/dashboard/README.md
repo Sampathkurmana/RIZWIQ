@@ -42,6 +42,21 @@ graph TD
 
 ---
 
+## 📷 Screen Previews
+
+Here are some of the main screens from the Trackify / RIZWIQ Telemetry Control Hub:
+
+### 1. Operator Dashboard Overview
+![Operator Dashboard](images/dashboard_page.png)
+
+### 2. Device Screenshots Hub
+![Device Screenshots Hub](images/device_screenshots.png)
+
+### 3. Remote Device Control Console
+![Remote Device Control](images/remote_control.png)
+
+---
+
 ## 🔒 Security & Access Control
 
 The dashboard implements a strict operator authentication gate to prevent unauthorized access:
